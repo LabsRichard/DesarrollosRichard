@@ -1,0 +1,20 @@
+# Ignore the Python virtual environment
+.venv/
+__pycache__/
+
+# Ignore data files
+*.csv
+*.xlsx
+*.parquet
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+
+# ── Scripts temporales / efímeros (generados por agentes Copilot) ──
+# Usar prefijo _temp_ para scripts one-shot → se eliminan tras uso
+_temp_*.py
+_temp_*.sh
